@@ -1,0 +1,2 @@
+# genai
+Spring AI Practise
